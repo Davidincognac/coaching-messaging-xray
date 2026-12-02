@@ -3,6 +3,7 @@ title: Starting a coaching business checklist: 15 things, in order
 date: 2026-11-23
 image: starting-a-coaching-business-checklist.jpg
 summary: A starting a coaching business checklist only works if it's in the right order. Here are 15 steps, from picking who you help to your first month of numbers, with the ones people skip marked.
+description: A 15-step checklist for starting a coaching business, in the right order: from picking who you help to your first month of numbers.
 ---
 Starting a coaching business comes down to 15 jobs, and the order is what makes it work. Decide who you help and what you sell first. Then sort the legal and money basics. Then build the few things people see. Then go and talk to people. A lot of new coaches do it backwards and build the website first.
 

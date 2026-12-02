@@ -3,6 +3,8 @@ title: Does a life coach need a business license? What the rules actually say
 date: 2026-11-23
 image: does-a-life-coach-need-a-business-license.jpg
 summary: In the US, life coaching isn't a licensed profession, so you don't need a coaching license. You may still need a general business license from your city or county, and some things coaches say can cross into licensed work like therapy.
+seo_title: Does a life coach need a business license? The rules
+description: In the US, life coaching isn't a licensed profession. You may still need a city or county business license, and some advice can cross into therapy.
 ---
 No, not a coaching license. Life coaching isn't a licensed profession in the US, so no state requires a license to call yourself a life coach. But that's not the whole answer. Your city, county or state may still want a general business license for any business run there, and if your coaching strays into therapy, medical or investment advice, you're into work that does need a license.
 

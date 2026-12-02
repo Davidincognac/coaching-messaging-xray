@@ -2,6 +2,7 @@
 title: Ideal coaching client: what it is and how to find yours
 date: 2026-09-29
 summary: An ideal coaching client is someone with a specific reason to get help now, who can name their problem, and whose problem you've already solved. Age and income can't tell you who that is. 90.6% of coaching niches hold buyers at more than one stage of awareness.
+description: An ideal coaching client has a specific reason to get help now and a problem you've already solved. Age and income can't tell you who that is.
 ---
 An ideal coaching client is someone with a specific reason to get help now, who can name their problem, and whose problem you've solved before. That's it. Budget, personality and age come after those three.
 

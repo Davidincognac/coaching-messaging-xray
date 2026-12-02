@@ -3,6 +3,7 @@ title: Coaching offer: what to say so people want to buy it
 date: 2026-11-02
 image: coaching-offer-four-questions.jpg
 summary: Coaching websites are bad at saying what they actually sell. In this article we show you how to write an offer a stranger understands, with a full before and after example.
+description: Coaching websites are bad at saying what they sell. How to write an offer a stranger understands, with a full before and after example.
 ---
 Try this before you read any further. Open your own homepage, and pretend you've never met yourself. Then answer three questions using only what's on the screen. What does this person sell? What will be different for me afterwards? And what do I actually get if I say yes?
 

@@ -3,6 +3,8 @@ title: Coaching business names: 60 ideas and how to pick one that works
 date: 2026-10-26
 image: coaching-business-names.jpg
 summary: 60 coaching business name ideas by niche, plus how to choose: your own name or a brand, plain or clever, and how to check the name is free before you print anything.
+seo_title: Coaching business names: 60 ideas and how to pick one
+description: 60 coaching business name ideas by niche, plus how to choose between your own name and a brand, and how to check the name is free.
 ---
 A good coaching business name is easy to say, easy to spell and tells people what you do or who you are. Use your own name if you're the product and plan to stay a one-person business. Use a brand name if you want to grow, hire or sell one day. Then check it's free: company register, trade marks, domain and social handles, before you print anything.
 

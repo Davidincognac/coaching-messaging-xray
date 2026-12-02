@@ -3,6 +3,7 @@ title: How to become a career coach, and actually get clients
 date: 2026-11-23
 image: career-coach-cv.jpg
 summary: Training teaches you how to coach, but not who to coach or how to find them. In this article we cover the steps to becoming a career coach who actually gets clients.
+description: Training teaches you how to coach, not who to coach or how to find them. The steps to becoming a career coach who actually gets clients.
 ---
 If you search for how to become a career coach, you'll find page after page telling you which course to take. Some of them are good. But a course teaches you how to coach. It doesn't tell you who to coach, what they're actually worried about, or how they'll ever find you. And that's the bit that decides whether you end up with a business or an expensive certificate on the wall.
 

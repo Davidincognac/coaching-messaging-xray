@@ -3,6 +3,7 @@ title: How to start a health coaching business (and a wellness one)
 date: 2026-11-23
 image: how-to-start-a-health-coaching-business.jpg
 summary: To start a health coaching business, pick one health problem for one group of people, build a package with a price, stay on the right side of the medical line, write a one-page plan, and find clients where that group already talks.
+description: Pick one health problem for one group, build a priced package, stay on the right side of the medical line, and find clients where that group talks.
 ---
 To start a health or wellness coaching business, pick one health goal for one group of people, build one package with a price, stay clearly on the coaching side of the medical line, write a one-page plan with the client sum on it, and go where that group already asks for help. The training is the easy bit. The business side is where health coaches get stuck.
 

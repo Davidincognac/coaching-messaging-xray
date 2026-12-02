@@ -248,7 +248,7 @@ _JS = """
 
 def page(body, title="Your coaching social media, read the way a stranger reads it"):
     """The whole page for both social screens: the dark shell, a quiet nav, the footer."""
-    return ('<!doctype html><html lang="en"><head>'
+    return ('<!doctype html><html lang="en-GB"><head>'
             '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             + _brand.head_meta("/social", title, index=False)
             + '<style>' + _CSS + '</style></head><body>'

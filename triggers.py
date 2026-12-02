@@ -576,7 +576,7 @@ document.documentElement.className += ' js';
 """
 
 
-_SHELL = """<!doctype html><html lang="en"><head>
+_SHELL = """<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" href="/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico">

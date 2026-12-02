@@ -3,6 +3,7 @@ title: Life coach photoshoot ideas: 20 shots a coach actually needs
 date: 2026-10-26
 image: coaching-photos.jpg
 summary: Life coach photoshoot ideas that earn their place on your website: the homepage photo, you with a client, 20 settings and poses to try, and how to brief the photographer so you don't end up with 200 photos you never use.
+description: Life coach photoshoot ideas that earn a place on your website: 20 settings and poses, and how to brief the photographer so the photos get used.
 ---
 For a coaching photoshoot you need fewer photos than you think. You want one clear photo of your face for the top of your homepage, a few of you working with someone like your client, and a handful of plain shots for your about page, social profiles and blog. Brief the photographer on who your client is before you talk about outfits or locations.
 

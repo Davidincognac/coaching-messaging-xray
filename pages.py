@@ -144,7 +144,7 @@ _PROSE_CSS = """
 
 """
 
-_SHELL = """<!doctype html><html lang="en"><head>
+_SHELL = """<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 __SEO__
 __EXTRA__
@@ -245,9 +245,13 @@ def render_book_call():
 </div>
 </div></section>"""
     return shell("", "Book a free 30 minute call",
-                 "Book a free 30 minute call with David Poole. Tell him who you coach and what is "
+                 "Book a free 30 minute call with David Poole. Tell him who you coach and what's "
                  "going on with getting clients, and get a straight answer on what to change first.",
-                 active="book", path="/book-a-call", hero_html=hero_html, extra_head=_BOOK_CSS)
+                 active="book", path="/book-a-call", hero_html=hero_html,
+                 extra_head=_BOOK_CSS + _brand.page_schema(
+                     "Book a free 30 minute call",
+                     "Book a free 30 minute call with David Poole about getting coaching clients.",
+                     "/book-a-call", kind="ContactPage"))
 
 
 # --------------------------------------------------------------------------- about
@@ -424,6 +428,11 @@ def _read_all_posts():
             "title": title,
             "date": meta.get("date", "") or (_DATED.match(name).group(1) if _DATED.match(name) else ""),
             "summary": meta.get("summary", ""),
+            # The search result can need shorter words than the page. `seo_title:` and
+            # `description:` set the <title> and meta description without touching the H1
+            # or the "In short" answer, which stay as written.
+            "seo_title": meta.get("seo_title", ""),
+            "description": meta.get("description", ""),
             # `image:` in front matter is the picture the post shares itself with. A bare
             # filename means posts/images/, anything with a slash is taken as written.
             "image": meta.get("image", ""),
@@ -549,7 +558,16 @@ def split_faq(body):
 _POST_LINK = re.compile(r"\]\(/blog/([a-z0-9-]+)\)")
 
 
-def related(posts, slug, limit=3):
+_TOPIC_SKIP = {"how", "to", "a", "an", "the", "for", "of", "and", "in", "on", "your", "you",
+               "do", "does", "what", "is", "are", "with", "without", "coaching", "coach",
+               "coaches", "business", "ideas", "need", "best", "vs"}
+
+
+def _topic_words(p):
+    return {w for w in p["slug"].split("-") if w not in _TOPIC_SKIP and not w.isdigit()}
+
+
+def related(posts, slug, limit=4):
     """What to read next, taken from the links the posts already make.
 
     This used to be the first three posts by date, which meant every post on the site
@@ -566,12 +584,38 @@ def related(posts, slug, limit=3):
         if s in by_slug and s not in order:
             order.append(s)
 
-    for s in _POST_LINK.findall(me["body"] if me else ""):
+    # At most two slots go to the posts this one already links to. Those links mostly point
+    # at the same few pillar posts (pricing, the five-second test), so letting them fill every
+    # slot meant older posts like the health and financial coaching guides were linked from
+    # almost nowhere. Posts sharing a topic word ("health", "career", "website") come next,
+    # then the rest of the post's own links, then the ones that link back, then the newest.
+    own = [s for s in _POST_LINK.findall(me["body"] if me else "") if s in by_slug]
+    for s in own[:2]:
+        add(s)
+    mine = _topic_words(me) if me else set()
+    if mine:
+        for p in sorted((p for p in posts if p["slug"] != slug),
+                        key=lambda p: -len(mine & _topic_words(p))):
+            if len(order) >= limit - 1:
+                break
+            if mine & _topic_words(p):
+                add(p["slug"])
+    # The last slot is always the post written just before this one. Without it, posts that
+    # share no topic word with anything (names, photos, statistics) were linked from nowhere.
+    i = next((n for n, p in enumerate(posts) if p["slug"] == slug), -1)
+    for p in posts[i + 1:] + posts[:i + 1]:
+        if p["slug"] != slug and p["slug"] not in order:
+            add(p["slug"])
+            break
+    for s in own:
         add(s)
     for p in posts:
         if p["slug"] != slug and slug in _POST_LINK.findall(p["body"]):
             add(p["slug"])
-    for p in posts:
+    # Last resort: the posts written just before this one, wrapping round to the newest.
+    # Filling with the newest every time left the same handful under every post.
+    i = next((n for n, p in enumerate(posts) if p["slug"] == slug), -1)
+    for p in posts[i + 1:] + posts[:i + 1]:
         add(p["slug"])
     return [by_slug[s] for s in order[:limit]]
 
@@ -611,7 +655,8 @@ minutes and it tells you what your market is already responding to.</p>
             + summ + "</li>")
     body = '<ul class="postlist">' + "".join(items) + "</ul>"
     return shell(body, "Blog", "What comes out of scoring 10,954 coaching websites and mapping 918 coaching markets. Research notes, with the numbers behind them.",
-                 active="blog", path="/blog", hero_html=hero_html)
+                 active="blog", path="/blog", hero_html=hero_html,
+                 extra_head=_brand.page_schema("Blog", "Research notes on coaching websites and coaching markets, with the numbers behind them.", "/blog", kind="CollectionPage"))
 
 
 def render_post(slug):
@@ -694,7 +739,8 @@ def render_post(slug):
         extra = _brand.article_schema(p_["title"], p_["summary"], path, p_["date"],
                                       [(q, plain(a)) for q, a in faqs], trail,
                                       image=share_image(p_.get("image", "")))
-        return shell(body, p_["title"], p_["summary"], active="blog", path=path,
+        return shell(body, p_.get("seo_title") or p_["title"],
+                     p_.get("description") or p_["summary"], active="blog", path=path,
                      hero_html=hero_html, extra_head=extra, image=p_.get("image", ""))
     return None
 
@@ -777,7 +823,8 @@ the address and we will remove it.</p>
 
 <p class="stamp">Last updated {datetime.utcnow().strftime('%d %B %Y')}</p>
 """
-    return shell(body, "Privacy", "What this site collects, why, how long we keep it and which companies see it. Written to match what the code actually does.", path="/privacy")
+    return shell(body, "Privacy", "What this site collects, why, how long we keep it and which companies see it. Written to match what the code actually does.", path="/privacy",
+                 extra_head=_brand.page_schema("Privacy", "Privacy for {}.".format(_brand.COMPANY["site"]), "/privacy"))
 
 
 def render_terms():
@@ -834,7 +881,8 @@ this does not remove the protections of your own country's law.</p>
 
 <p class="stamp">Last updated {datetime.utcnow().strftime('%d %B %Y')}</p>
 """
-    return shell(body, "Terms", "The terms covering the free tools and the paid research file, including refunds, what you may do with it, and who you are dealing with.", path="/terms")
+    return shell(body, "Terms", "The terms covering the free tools and the paid research file, including refunds, what you may do with it, and who you are dealing with.", path="/terms",
+                 extra_head=_brand.page_schema("Terms", "Terms for {}.".format(_brand.COMPANY["site"]), "/terms"))
 
 
 def render_cookies():
@@ -867,7 +915,8 @@ payment safely. Their policy covers that page, not this one.</p>
 
 <p class="stamp">Last updated {datetime.utcnow().strftime('%d %B %Y')}</p>
 """
-    return shell(body, "Cookies", "The two tools on this site that set cookies, Microsoft Clarity and Google Analytics, and how they only run if you click OK.", path="/cookies")
+    return shell(body, "Cookies", "The two tools on this site that set cookies, Microsoft Clarity and Google Analytics, and how they only run if you click OK.", path="/cookies",
+                 extra_head=_brand.page_schema("Cookies", "Cookies for {}.".format(_brand.COMPANY["site"]), "/cookies"))
 
 
 _H2 = re.compile(r"<h2>")

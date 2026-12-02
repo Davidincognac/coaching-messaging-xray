@@ -263,7 +263,7 @@ _WEB_CSS = """
   @media(max-width:560px){#result:not(:empty){padding:30px 16px 64px}}
 """
 
-PAGE = """<!doctype html><html lang="en"><head>
+PAGE = """<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <!--SEO-->
 <style>""" + _brand.fmt(_brand.FONT_FACES + _brand.BRAND_TOKENS + _brand.CHROME_CSS) + """
@@ -1469,7 +1469,7 @@ def render_result(res, first_name="", lead_token=""):
 #  DRAFT COPY, David to refine. Payment/checkout not wired yet.
 #  <<< Meta Pixel / Google tag goes in the <head> here once you have the IDs. >>>
 # ============================================================================
-OFFER_PAGE = """<!doctype html><html lang="en"><head>
+OFFER_PAGE = """<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Marketing Intelligence File</title>
 <!-- RETARGETING: paste your Meta Pixel and/or Google tag here. A visit to /offer = a warm audience. -->
@@ -2391,7 +2391,7 @@ def _render_salespage(first_name, headline, tokens, score, screenshot="", raw_js
             '<div class="cf-note">Checkout opens here very soon. Your link stays live, so you can come back any time.</div>'
             f'<button class="cta-btn" disabled>{buy_btn}</button>')
 
-    return f"""<!doctype html><html lang="en"><head>
+    return f"""<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Your Marketing Intelligence File | {fn}</title>
 {_brand.head_meta("/salespage", index=False)}

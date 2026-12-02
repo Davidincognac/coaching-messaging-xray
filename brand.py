@@ -351,7 +351,7 @@ def nav_html(active="", links=True):
         items = '<div class="gb-links">' + "".join(parts) + "</div>"
     return (
         '<nav class="gb-nav">'
-        '<img src="/angelo-nav.webp" width="38" height="34" alt="">'
+        '<img src="/angelo-nav.webp" width="38" height="34" alt="Angelo">'
         f'<a class="gb-name" href="/">{COMPANY["site"]}</a>'
         f"{items}</nav>"
     )
@@ -444,7 +444,9 @@ def page_title(title):
         return COMPANY["site"]
     if COMPANY["site"].lower() in title.lower():
         return title
-    return title + TITLE_SUFFIX if len(title) + len(TITLE_SUFFIX) <= 60 else title + " | GBTI"
+    # A long title gets no brand at all. " | GBTI" pushed most posts past the 60 characters
+    # Google shows, so the end of the title got cut to make room for initials nobody searches.
+    return title + TITLE_SUFFIX if len(title) + len(TITLE_SUFFIX) <= 60 else title
 
 
 def head_meta(path="/", title="", description="", index=True, image=""):
@@ -525,6 +527,8 @@ def robots_txt():
         "User-agent: *\n"
         "Allow: /$\n"
         "Disallow: /social\n"
+        # Leftovers from the old Divi site. They 404, and Google kept spending visits on them.
+        "Disallow: /*?et_blog\n"
         "Disallow: /salespage\n"
         "Disallow: /offer\n"
         "Disallow: /mockup/\n"
@@ -696,6 +700,35 @@ def person_schema(path="/about"):
         {**PERSON, "@id": BASE_URL + "/#david",
          "description": "Reads and scores coaching websites, then builds from what the "
                         "counting says rather than from what sounds right."},
+        ORGANISATION,
+    ]})
+
+
+def page_schema(name, description, path, kind="WebPage"):
+    """The plain pages (blog index, booking, legal) said nothing about themselves in markup.
+
+    A WebPage that names the site and the publisher, plus the breadcrumb, is all they need:
+    it tells a search engine whose page this is without claiming a structure it doesn't have.
+    """
+    url = BASE_URL + path
+    return _jsonld({"@context": "https://schema.org", "@graph": [
+        {
+            "@type": kind,
+            "@id": url + "#webpage",
+            "url": url,
+            "name": name,
+            "description": description,
+            "isPartOf": {"@id": BASE_URL + "/#website"},
+            "publisher": {"@id": BASE_URL + "/#organisation"},
+            "inLanguage": "en-GB",
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
+                {"@type": "ListItem", "position": 2, "name": name, "item": url},
+            ],
+        },
         ORGANISATION,
     ]})
 

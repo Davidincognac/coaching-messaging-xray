@@ -2,6 +2,8 @@
 title: Christian life coaching niches: 20+ ideas, and what their buyers want
 date: 2026-09-29
 summary: Christian life coaching niches include marriage, parenting, ministry leaders, faith-based business, debt freedom, grief and more. Here are 20+ ideas, the six markets where faith decides the purchase, and how to pick yours.
+seo_title: Christian life coaching niches: 20+ ideas and how to pick
+description: 20+ Christian life coaching niches, from marriage and grief to ministry leaders, the 6 markets where faith decides the purchase, and how to pick.
 ---
 Search for a Christian life coach and you'll get hundreds of people describing themselves exactly that way. Hardly any of them say what they'd actually help you with.
 
