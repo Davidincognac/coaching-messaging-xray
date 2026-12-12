@@ -1,14 +1,14 @@
 ---
-title: Coaching packages: how to put one together
-date: 2027-04-26
+title: Life coaching packages: 8 examples and how to build yours
+date: 2026-12-12
 image: coaching-packages-three-sheets.jpg
-summary: A coaching package that just says six sessions is hard to sell, because nobody can picture what they're buying. In this article we build one step by step, from vague to clear.
+summary: Eight life coaching package examples, a template you can copy, and one package built step by step until a stranger can say yes to it.
 ---
-A good coaching package tells a stranger exactly what they're buying: how long it lasts, how often you meet, what happens between sessions, what's included and what isn't, what it costs and how they can pay. You put one together by making those decisions one at a time, writing each answer down, and stopping when someone who's never met you could read it and know what saying yes means.
+A good life coaching package tells a stranger exactly what they're buying: how long it lasts, how often you meet, what happens between sessions, what's included and what isn't, what it costs and how they can pay. You put one together by making those decisions one at a time, writing each answer down, and stopping when someone who's never met you could read it and know what saying yes means.
 
 ![A coach at a table comparing three handwritten package options laid side by side](coaching-packages-three-sheets.jpg)
 
-The easiest way to show you is to build one. So below I'll take a made-up coach from "six sessions" to a finished package, one decision at a time, with the package written out as it changes.
+The easiest way to show you is to build one. So below I'll take a made-up coach from "six sessions" to a finished package, one decision at a time, with the package written out as it changes. After that there are eight more life coaching package examples, all different shapes, and a template you can copy for your own.
 
 ## Why "six sessions" isn't a package
 
@@ -128,6 +128,111 @@ Read that as a stranger. You'd know who it's for, what it costs and what to do n
 
 That short call at the end is where the package gets tested, and [how to run a coaching discovery call](/blog/coaching-discovery-call) shows you what to say on it.
 
+## 8 life coaching package examples
+
+Gemma's is one shape. Here are eight more, so you can see how different packages look next to each other. Like Gemma, the coaches and the prices are made up. Look at the shape, don't copy the numbers.
+
+### 1. The one-off session
+
+**For:** someone with one decision to make, like whether to take a job offer.
+
+**What they get:** one 90-minute session on video, and a one-page summary of what you agreed, sent the next day.
+
+**Price:** £180.
+
+Good as a small option under a bigger package. Not a lot changes in 90 minutes, so don't make it the main thing you sell.
+
+### 2. The four-week starter
+
+**For:** someone who wants to try coaching before they commit to three months.
+
+**What they get:** 4 weekly sessions of 60 minutes. Email between sessions, with a reply within one working day.
+
+**Price:** £420.
+
+Say what happens at the end. If there's a bigger package they can move on to, tell them now, not in week four.
+
+### 3. The three-month package
+
+**For:** someone making one clear change. Say a confidence coach working with people who freeze up in meetings.
+
+**What they get:** 12 weeks. 6 sessions of 60 minutes, every two weeks. A short workbook to fill in between sessions. Weekday messages.
+
+**Price:** £900, or three monthly payments of £300.
+
+This is the shape you see more than any other, because three months is long enough for something to change and short enough for people to picture.
+
+### 4. The six-month package
+
+**For:** changes that take longer. Say a health coach helping someone change how they eat and move, alongside whatever their doctor tells them, not instead of it.
+
+**What they get:** 12 sessions of 45 minutes, every two weeks. A check-in message every Monday. A proper review at the three-month point.
+
+**Price:** £1,800, or six monthly payments of £300.
+
+Six months is a big ask from a stranger. The review halfway through gives them a point to aim for.
+
+### 5. The monthly retainer
+
+**For:** past clients who want to keep going after their main package ends.
+
+**What they get:** 2 sessions a month, plus messages on weekdays. Month to month, stop with one month's notice.
+
+**Price:** £250 a month.
+
+This works well for people who already know you. It's hard to sell to a stranger, because there's no finish line for them to picture.
+
+### 6. The group program
+
+**For:** people with the same problem who don't mind sharing it. Say a career coach working with people who've just been made redundant.
+
+**What they get:** 8 weekly group calls of 90 minutes, up to 10 people. One 30-minute one-to-one call before the group starts.
+
+**Price:** £450 per person.
+
+Say how many people will be in the group and what happens if they miss a call. Those are the first two things people ask.
+
+### 7. The VIP day
+
+**For:** busy clients who'd rather get it done in one go than spread it over weeks.
+
+**What they get:** one 5-hour session, in person or on video. Two 30-minute follow-up calls in the month after.
+
+**Price:** £1,200.
+
+The follow-up calls are what make it work. Without them it's a long day that people forget by the following week.
+
+### 8. Course plus calls
+
+**For:** someone who wants to go at their own pace, but not on their own.
+
+**What they get:** an online course of 6 short modules, plus 3 one-to-one calls of 45 minutes to talk through what they've done.
+
+**Price:** £600.
+
+Plenty of people buy a course and never finish it. The calls are what keep them going, so put them on the calendar on day one.
+
+## A coaching package template you can copy
+
+Every example above answers the same questions in the same order. Here they are as a template. Fill in the brackets and you've got a package a stranger can read.
+
+> **[A name that says the result]**
+> For: [who it's for, in the words they'd use about themselves]
+>
+> **What you get:** [number] sessions of [length] on [video, phone or in person], [how often], over [number] weeks.
+>
+> **Between sessions:** [what you'll do, and how fast you'll reply]
+>
+> **Not included:** [what you don't do]
+>
+> **Price:** [the price, and any payment plan]
+>
+> **Moving a session:** [your notice period, and what happens if they don't turn up]
+>
+> **Next step:** [the one thing to do now]
+
+If you can't fill a bracket in, that's the decision you haven't made yet. Go back to the step above that covers it.
+
 ## Good, better, best: when three tiers help and when they don't
 
 You'll have seen the three-tier idea, like bronze, silver and gold, with three boxes side by side and the middle one highlighted as the best value.
@@ -142,13 +247,21 @@ Each one is for a different person, and a reader can see which one they are.
 
 It just confuses people when the tiers are basically the same thing with different labels. "VIP access" and "priority support" don't tell anyone anything. If someone has to study three boxes to work out the difference, they'll often close the page and decide to think about it.
 
-It also confuses things when you're new. If you haven't sold many packages yet, you don't know which version people want, so you're guessing three times instead of once. In my opinion, start with one clear package, sell it to a handful of people, listen to what they ask for, and then decide if you need a smaller or bigger version.
+It also confuses things when you're new. If you haven't sold many packages yet, you don't know which version people want, so you'd be taking a punt three times instead of once. In my opinion, start with one clear package, sell it to a handful of people, listen to what they ask for, and then decide if you need a smaller or bigger version.
 
 And if you do go with three, make sure each box answers the same questions in the same order: how long, how often, what's between sessions, what's included, what it costs. Otherwise people can't compare them properly.
 
 Once people can see what they're buying, the next thing they want is to know it works for people like them. [How to get coaching testimonials people believe](/blog/coaching-testimonials) covers that.
 
 ## FAQ
+
+### How much do life coaching packages cost?
+
+There's no one going rate, and I won't make one up. The price comes from how much of you is in it: how many sessions, how long they are, and how much help there is between them. The examples above run from £180 to £1,800 to show different shapes, but they're made up. [How to price your coaching](/blog/coaching-pricing) shows you how to work out your own.
+
+### What's the difference between a coaching program and a coaching package?
+
+The program is what you take people through, the steps from where they are to where they want to be. The package is how you sell it: how long, how many sessions, what's between them and what it costs. You can sell the same program in more than one package. [How to create a coaching program](/blog/how-to-create-a-coaching-program) covers the program side.
 
 ### How many sessions should a coaching package have?
 

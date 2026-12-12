@@ -81,7 +81,7 @@ If your first call is just a quick chat to check you're a good fit, keep it free
 
 A coaching package should say exactly what someone gets, so they can compare it with what they're paying. That means the same things that change the price: how long each session is, how often you meet, how many sessions, what material comes with it, and what support they get between sessions.
 
-If you've got two or three set ways of working, lay them out side by side on the page, with what's in each one and what it costs. Then people can pick the one that fits, instead of guessing. If every programme is built from scratch, show the menu of options instead, and give a price once you've talked. That's the window approach again.
+If you've got two or three set ways of working, lay them out side by side on the page, with what's in each one and what it costs. Then people can pick the one that fits. There are [eight life coaching package examples](/blog/coaching-packages) laid out that way if you want to see some. If every programme is built from scratch, show the menu of options instead, and give a price once you've talked. That's the window approach again.
 
 And if you're not sure your offer is clear enough to put a price next to, that's a different problem, and it's the one [the coaching offer post](/blog/coaching-offer) deals with.
 
