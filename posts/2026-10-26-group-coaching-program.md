@@ -87,7 +87,7 @@ That halfway call is a good idea in any group. It's where you find out what some
 
 Group coaching should cost each person less than your one-to-one work, but don't price it like a cheap course. Amira's made-up one-to-one package is £1,200, so she prices the group at £600 per person, or two payments of £300. Eight people at £600 is £4,800 for eight weeks of group sessions, which is more than she'd earn doing the same hours one-to-one.
 
-Be careful with special offers. I spent years doing marketing for driving schools, and special offers on the side of the car hurt them, because pupils couldn't tell one school from another and just picked the cheapest. The voucher-site deals were worse, and ran schools at a loss. If people can't see why your program is worth it, a discount just teaches them to wait for the next one. For more on setting and showing a price, read [whether to show your coaching prices](/blog/coaching-pricing).
+Be careful with special offers. I spent years doing marketing for driving schools, and special offers on the side of the car hurt them, because pupils couldn't tell one school from another and just picked the cheapest. The voucher-site deals were worse, and ran schools at a loss. If people can't see why your program is worth it, a discount just teaches them to wait for the next one. For more on setting and showing a price, read [whether to show your coaching prices](/blog/coaching-pricing). And if you want the group to grow past your first eight, utobo has a guide to [building a group coaching program that scales](https://utobo.com/blog/build-a-group-coaching-program-that-scales).
 
 ### Step 7: decide who gets in
 
